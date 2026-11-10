@@ -1,0 +1,734 @@
+- main [ref=e4]:
+  - generic [ref=e5]:
+    - navigation [ref=e7]:
+      - link "All54" [ref=e8] [cursor=pointer]:
+        - /url: "#?"
+      - link "Passed36" [ref=e9] [cursor=pointer]:
+        - /url: "#?q=s%3Apassed"
+        - img [ref=e10]
+        - text: Passed36
+      - link "Failed18" [ref=e12] [cursor=pointer]:
+        - /url: "#?q=s%3Afailed"
+        - img [ref=e13]
+        - text: Failed18
+      - link "Flaky0" [ref=e15] [cursor=pointer]:
+        - /url: "#?q=s%3Aflaky"
+      - link "Skipped0" [ref=e16] [cursor=pointer]:
+        - /url: "#?q=s%3Askipped"
+      - link "Speedboard" [ref=e17] [cursor=pointer]:
+        - /url: "#?speedboard"
+        - img [ref=e18]
+      - button "Settings" [ref=e20] [cursor=pointer]:
+        - img [ref=e21]
+    - generic [ref=e23]:
+      - img
+      - textbox "Search tests" [ref=e24]
+  - generic [ref=e26]:
+    - generic [ref=e28]: 5/22/2026, 4:09:03 PM
+    - generic [ref=e29]: "Total time: 3.9m"
+  - generic [ref=e30]:
+    - button "home.spec.ts" [expanded] [ref=e31] [cursor=pointer]:
+      - img [ref=e32]
+      - text: home.spec.ts
+    - region [ref=e34]:
+      - list [ref=e35]:
+        - listitem [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - img [ref=e40]
+              - generic [ref=e42]:
+                - link "Home page (/en) › footer renders social links" [ref=e43] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1c246e8e55a2deb42371"
+                - generic [ref=e46] [cursor=pointer]: chromium
+            - generic [ref=e47]: 29.6s
+          - generic [ref=e49]:
+            - link "home.spec.ts:39" [ref=e50] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1c246e8e55a2deb42371"
+              - generic [ref=e51]: home.spec.ts:39
+            - link "View video" [ref=e52] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1c246e8e55a2deb42371&run=0&anchor=attachment-video"
+              - img [ref=e53]
+        - listitem [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - img [ref=e59]
+              - generic [ref=e61]:
+                - link "Home page (/en) › hero section renders heading and booking bar" [ref=e62] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-acc408cb7ca45bf46d15"
+                - generic [ref=e65] [cursor=pointer]: mobile-chrome
+            - generic [ref=e66]: 1.0m
+          - link "home.spec.ts:8" [ref=e69] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-acc408cb7ca45bf46d15"
+            - generic [ref=e70]: home.spec.ts:8
+        - listitem [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - img [ref=e75]
+              - generic [ref=e77]:
+                - link "Home page (/en) › all section anchors exist on the page" [ref=e78] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-25201d71b472e82a0429"
+                - generic [ref=e81] [cursor=pointer]: mobile-chrome
+            - generic [ref=e82]: 41.8s
+          - link "home.spec.ts:16" [ref=e85] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-25201d71b472e82a0429"
+            - generic [ref=e86]: home.spec.ts:16
+        - listitem [ref=e87]:
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - img [ref=e91]
+              - generic [ref=e93]:
+                - link "Home page (/en) › rooms section renders two room cards" [ref=e94] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-61198a28cf4910d0ba1b"
+                - generic [ref=e97] [cursor=pointer]: mobile-chrome
+            - generic [ref=e98]: 1.0m
+          - link "home.spec.ts:22" [ref=e101] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-61198a28cf4910d0ba1b"
+            - generic [ref=e102]: home.spec.ts:22
+        - listitem [ref=e103]:
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - img [ref=e107]
+              - generic [ref=e109]:
+                - link "Home page (/en) › excursions section renders six cards" [ref=e110] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-5b1b132c3328b23f8790"
+                - generic [ref=e113] [cursor=pointer]: mobile-chrome
+            - generic [ref=e114]: 1.0m
+          - link "home.spec.ts:27" [ref=e117] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-5b1b132c3328b23f8790"
+            - generic [ref=e118]: home.spec.ts:27
+        - listitem [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - img [ref=e123]
+              - generic [ref=e125]:
+                - link "Home page (/en) › contact form fields are present" [ref=e126] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1f63c19223385e4591db"
+                - generic [ref=e129] [cursor=pointer]: mobile-chrome
+            - generic [ref=e130]: 1.0m
+          - link "home.spec.ts:32" [ref=e133] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1f63c19223385e4591db"
+            - generic [ref=e134]: home.spec.ts:32
+        - listitem [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - img [ref=e139]
+              - generic [ref=e141]:
+                - link "Home page (/en) › footer renders social links" [ref=e142] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-5416ca8f99545cc138b3"
+                - generic [ref=e145] [cursor=pointer]: mobile-chrome
+            - generic [ref=e146]: 1.0m
+          - link "home.spec.ts:39" [ref=e149] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-5416ca8f99545cc138b3"
+            - generic [ref=e150]: home.spec.ts:39
+        - listitem [ref=e151]:
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - img [ref=e155]
+              - generic [ref=e157]:
+                - link "Root redirect › / redirects to a locale-prefixed route" [ref=e158] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-11bbe145b0c67ebb4a37"
+                - generic [ref=e161] [cursor=pointer]: mobile-chrome
+            - generic [ref=e162]: 1.0m
+          - link "home.spec.ts:47" [ref=e165] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-11bbe145b0c67ebb4a37"
+            - generic [ref=e166]: home.spec.ts:47
+        - listitem [ref=e167]:
+          - generic [ref=e168]:
+            - generic [ref=e169]:
+              - img [ref=e171]
+              - generic [ref=e173]:
+                - link "Home page (/en) › hero section renders heading and booking bar" [ref=e174] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-2fb4064a1904a28f52ee"
+                - generic [ref=e177] [cursor=pointer]: chromium
+            - generic [ref=e178]: 26.7s
+          - link "home.spec.ts:8" [ref=e181] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-2fb4064a1904a28f52ee"
+            - generic [ref=e182]: home.spec.ts:8
+        - listitem [ref=e183]:
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - img [ref=e187]
+              - generic [ref=e189]:
+                - link "Home page (/en) › all section anchors exist on the page" [ref=e190] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1a4de5c8fa050dd7c2f7"
+                - generic [ref=e193] [cursor=pointer]: chromium
+            - generic [ref=e194]: 32.2s
+          - link "home.spec.ts:16" [ref=e197] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-1a4de5c8fa050dd7c2f7"
+            - generic [ref=e198]: home.spec.ts:16
+        - listitem [ref=e199]:
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - img [ref=e203]
+              - generic [ref=e205]:
+                - link "Home page (/en) › rooms section renders two room cards" [ref=e206] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-6c8b2ac149d288560cb0"
+                - generic [ref=e209] [cursor=pointer]: chromium
+            - generic [ref=e210]: 23.8s
+          - link "home.spec.ts:22" [ref=e213] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-6c8b2ac149d288560cb0"
+            - generic [ref=e214]: home.spec.ts:22
+        - listitem [ref=e215]:
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - img [ref=e219]
+              - generic [ref=e221]:
+                - link "Home page (/en) › excursions section renders six cards" [ref=e222] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-8142d292ed3a0fce93c8"
+                - generic [ref=e225] [cursor=pointer]: chromium
+            - generic [ref=e226]: 41.4s
+          - link "home.spec.ts:27" [ref=e229] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-8142d292ed3a0fce93c8"
+            - generic [ref=e230]: home.spec.ts:27
+        - listitem [ref=e231]:
+          - generic [ref=e232]:
+            - generic [ref=e233]:
+              - img [ref=e235]
+              - generic [ref=e237]:
+                - link "Home page (/en) › contact form fields are present" [ref=e238] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-09a22178d9c3aace8c0b"
+                - generic [ref=e241] [cursor=pointer]: chromium
+            - generic [ref=e242]: 34.6s
+          - link "home.spec.ts:32" [ref=e245] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-09a22178d9c3aace8c0b"
+            - generic [ref=e246]: home.spec.ts:32
+        - listitem [ref=e247]:
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - img [ref=e251]
+              - generic [ref=e253]:
+                - link "Root redirect › / redirects to a locale-prefixed route" [ref=e254] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-34e295a33e21575a1ee5"
+                - generic [ref=e257] [cursor=pointer]: chromium
+            - generic [ref=e258]: 40.9s
+          - link "home.spec.ts:47" [ref=e261] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=d318381359a9b96acb1e-34e295a33e21575a1ee5"
+            - generic [ref=e262]: home.spec.ts:47
+  - generic [ref=e263]:
+    - button "navigation.spec.ts" [expanded] [ref=e264] [cursor=pointer]:
+      - img [ref=e265]
+      - text: navigation.spec.ts
+    - region [ref=e267]:
+      - list [ref=e268]:
+        - listitem [ref=e269]:
+          - generic [ref=e270]:
+            - generic [ref=e271]:
+              - img [ref=e273]
+              - generic [ref=e275]:
+                - link "Navbar › locale switcher opens and lists all 5 options" [ref=e276] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-2f6750268f0eae95298f"
+                - generic [ref=e279] [cursor=pointer]: chromium
+            - generic [ref=e280]: 28.2s
+          - generic [ref=e282]:
+            - link "navigation.spec.ts:21" [ref=e283] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-2f6750268f0eae95298f"
+              - generic [ref=e284]: navigation.spec.ts:21
+            - link "View video" [ref=e285] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-2f6750268f0eae95298f&run=0&anchor=attachment-video"
+              - img [ref=e286]
+        - listitem [ref=e288]:
+          - generic [ref=e289]:
+            - generic [ref=e290]:
+              - img [ref=e292]
+              - generic [ref=e294]:
+                - link "Navbar › switching to DE navigates to /de" [ref=e295] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-31460448123e2d9dd841"
+                - generic [ref=e298] [cursor=pointer]: chromium
+            - generic [ref=e299]: 22.2s
+          - generic [ref=e301]:
+            - link "navigation.spec.ts:29" [ref=e302] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-31460448123e2d9dd841"
+              - generic [ref=e303]: navigation.spec.ts:29
+            - link "View video" [ref=e304] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-31460448123e2d9dd841&run=0&anchor=attachment-video"
+              - img [ref=e305]
+        - listitem [ref=e307]:
+          - generic [ref=e308]:
+            - generic [ref=e309]:
+              - img [ref=e311]
+              - generic [ref=e313]:
+                - link "Mobile menu › closes menu on link click and navigates" [ref=e314] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-6d0b3da08e6e2f1b8f80"
+                - generic [ref=e317] [cursor=pointer]: chromium
+            - generic [ref=e318]: 23.9s
+          - generic [ref=e320]:
+            - link "navigation.spec.ts:53" [ref=e321] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-6d0b3da08e6e2f1b8f80"
+              - generic [ref=e322]: navigation.spec.ts:53
+            - link "View video" [ref=e323] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-6d0b3da08e6e2f1b8f80&run=0&anchor=attachment-video"
+              - img [ref=e324]
+        - listitem [ref=e326]:
+          - generic [ref=e327]:
+            - generic [ref=e328]:
+              - img [ref=e330]
+              - generic [ref=e332]:
+                - link "Navbar › renders logo and nav links" [ref=e333] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c896e15c669da25edf80"
+                - generic [ref=e336] [cursor=pointer]: mobile-chrome
+            - generic [ref=e337]: 1.0m
+          - link "navigation.spec.ts:8" [ref=e340] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c896e15c669da25edf80"
+            - generic [ref=e341]: navigation.spec.ts:8
+        - listitem [ref=e342]:
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - img [ref=e346]
+              - generic [ref=e348]:
+                - link "Navbar › locale switcher opens and lists all 5 options" [ref=e349] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-d81c217492cc99c8f89a"
+                - generic [ref=e352] [cursor=pointer]: mobile-chrome
+            - generic [ref=e353]: 24.6s
+          - generic [ref=e355]:
+            - link "navigation.spec.ts:21" [ref=e356] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-d81c217492cc99c8f89a"
+              - generic [ref=e357]: navigation.spec.ts:21
+            - link "View video" [ref=e358] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-d81c217492cc99c8f89a&run=0&anchor=attachment-video"
+              - img [ref=e359]
+        - listitem [ref=e361]:
+          - generic [ref=e362]:
+            - generic [ref=e363]:
+              - img [ref=e365]
+              - generic [ref=e367]:
+                - link "Navbar › switching to DE navigates to /de" [ref=e368] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c2ab20ca0592436d763f"
+                - generic [ref=e371] [cursor=pointer]: mobile-chrome
+            - generic [ref=e372]: 27.6s
+          - generic [ref=e374]:
+            - link "navigation.spec.ts:29" [ref=e375] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c2ab20ca0592436d763f"
+              - generic [ref=e376]: navigation.spec.ts:29
+            - link "View video" [ref=e377] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c2ab20ca0592436d763f&run=0&anchor=attachment-video"
+              - img [ref=e378]
+        - listitem [ref=e380]:
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - img [ref=e384]
+              - generic [ref=e386]:
+                - link "Mobile menu › closes menu on link click and navigates" [ref=e387] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-f2f9d9c34ad057be90b5"
+                - generic [ref=e390] [cursor=pointer]: mobile-chrome
+            - generic [ref=e391]: 27.5s
+          - generic [ref=e393]:
+            - link "navigation.spec.ts:53" [ref=e394] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-f2f9d9c34ad057be90b5"
+              - generic [ref=e395]: navigation.spec.ts:53
+            - link "View video" [ref=e396] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-f2f9d9c34ad057be90b5&run=0&anchor=attachment-video"
+              - img [ref=e397]
+        - listitem [ref=e399]:
+          - generic [ref=e400]:
+            - generic [ref=e401]:
+              - img [ref=e403]
+              - generic [ref=e405]:
+                - link "Navbar › renders logo and nav links" [ref=e406] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-3054e7a61594c70d044a"
+                - generic [ref=e409] [cursor=pointer]: chromium
+            - generic [ref=e410]: 31.9s
+          - link "navigation.spec.ts:8" [ref=e413] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-3054e7a61594c70d044a"
+            - generic [ref=e414]: navigation.spec.ts:8
+        - listitem [ref=e415]:
+          - generic [ref=e416]:
+            - generic [ref=e417]:
+              - img [ref=e419]
+              - generic [ref=e421]:
+                - link "Navbar › Book Now link is visible" [ref=e422] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-604a87606b5414c9ab18"
+                - generic [ref=e425] [cursor=pointer]: chromium
+            - generic [ref=e426]: 16.6s
+          - link "navigation.spec.ts:15" [ref=e429] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-604a87606b5414c9ab18"
+            - generic [ref=e430]: navigation.spec.ts:15
+        - listitem [ref=e431]:
+          - generic [ref=e432]:
+            - generic [ref=e433]:
+              - img [ref=e435]
+              - generic [ref=e437]:
+                - link "Mobile menu › opens mobile menu and shows nav links" [ref=e438] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-4c08eba52704c50cc318"
+                - generic [ref=e441] [cursor=pointer]: chromium
+            - generic [ref=e442]: 12.0s
+          - link "navigation.spec.ts:44" [ref=e445] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-4c08eba52704c50cc318"
+            - generic [ref=e446]: navigation.spec.ts:44
+        - listitem [ref=e447]:
+          - generic [ref=e448]:
+            - generic [ref=e449]:
+              - img [ref=e451]
+              - generic [ref=e453]:
+                - link "Mobile menu › locale row visible in mobile menu" [ref=e454] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c959a987f104fd7deb6b"
+                - generic [ref=e457] [cursor=pointer]: chromium
+            - generic [ref=e458]: 12.9s
+          - link "navigation.spec.ts:62" [ref=e461] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-c959a987f104fd7deb6b"
+            - generic [ref=e462]: navigation.spec.ts:62
+        - listitem [ref=e463]:
+          - generic [ref=e464]:
+            - generic [ref=e465]:
+              - img [ref=e467]
+              - generic [ref=e469]:
+                - link "Navbar › Book Now link is visible" [ref=e470] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-0fb5d77b6ad9ca965a8f"
+                - generic [ref=e473] [cursor=pointer]: mobile-chrome
+            - generic [ref=e474]: 17.9s
+          - link "navigation.spec.ts:15" [ref=e477] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-0fb5d77b6ad9ca965a8f"
+            - generic [ref=e478]: navigation.spec.ts:15
+        - listitem [ref=e479]:
+          - generic [ref=e480]:
+            - generic [ref=e481]:
+              - img [ref=e483]
+              - generic [ref=e485]:
+                - link "Mobile menu › opens mobile menu and shows nav links" [ref=e486] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-698d6f3f8680acf93260"
+                - generic [ref=e489] [cursor=pointer]: mobile-chrome
+            - generic [ref=e490]: 23.1s
+          - link "navigation.spec.ts:44" [ref=e493] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-698d6f3f8680acf93260"
+            - generic [ref=e494]: navigation.spec.ts:44
+        - listitem [ref=e495]:
+          - generic [ref=e496]:
+            - generic [ref=e497]:
+              - img [ref=e499]
+              - generic [ref=e501]:
+                - link "Mobile menu › locale row visible in mobile menu" [ref=e502] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-f83c3892ef316915f45b"
+                - generic [ref=e505] [cursor=pointer]: mobile-chrome
+            - generic [ref=e506]: 17.8s
+          - link "navigation.spec.ts:62" [ref=e509] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=5d2868f7d23420c27cca-f83c3892ef316915f45b"
+            - generic [ref=e510]: navigation.spec.ts:62
+  - generic [ref=e511]:
+    - button "pages.spec.ts" [expanded] [ref=e512] [cursor=pointer]:
+      - img [ref=e513]
+      - text: pages.spec.ts
+    - region [ref=e515]:
+      - list [ref=e516]:
+        - listitem [ref=e517]:
+          - generic [ref=e518]:
+            - generic [ref=e519]:
+              - img [ref=e521]
+              - generic [ref=e523]:
+                - link "Shared layout on sub-pages › navbar is present on /en/rooms" [ref=e524] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-68b9e5322e9fdc1528df"
+                - generic [ref=e527] [cursor=pointer]: chromium
+            - generic [ref=e528]: 18.4s
+          - generic [ref=e530]:
+            - link "pages.spec.ts:35" [ref=e531] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-68b9e5322e9fdc1528df"
+              - generic [ref=e532]: pages.spec.ts:35
+            - link "View video" [ref=e533] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-68b9e5322e9fdc1528df&run=0&anchor=attachment-video"
+              - img [ref=e534]
+        - listitem [ref=e536]:
+          - generic [ref=e537]:
+            - generic [ref=e538]:
+              - img [ref=e540]
+              - generic [ref=e542]:
+                - link "Shared layout on sub-pages › navbar is present on /en/rooms" [ref=e543] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-6ae9e514abf9dca2b96b"
+                - generic [ref=e546] [cursor=pointer]: mobile-chrome
+            - generic [ref=e547]: 7.6s
+          - generic [ref=e549]:
+            - link "pages.spec.ts:35" [ref=e550] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-6ae9e514abf9dca2b96b"
+              - generic [ref=e551]: pages.spec.ts:35
+            - link "View video" [ref=e552] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-6ae9e514abf9dca2b96b&run=0&anchor=attachment-video"
+              - img [ref=e553]
+        - listitem [ref=e555]:
+          - generic [ref=e556]:
+            - generic [ref=e557]:
+              - img [ref=e559]
+              - generic [ref=e561]:
+                - link "Shared layout on sub-pages › clicking logo navigates to /en" [ref=e562] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-a7f57635f503c1b6a692"
+                - generic [ref=e565] [cursor=pointer]: mobile-chrome
+            - generic [ref=e566]: 12.8s
+          - generic [ref=e568]:
+            - link "pages.spec.ts:46" [ref=e569] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-a7f57635f503c1b6a692"
+              - generic [ref=e570]: pages.spec.ts:46
+            - link "View video" [ref=e571] [cursor=pointer]:
+              - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-a7f57635f503c1b6a692&run=0&anchor=attachment-video"
+              - img [ref=e572]
+        - listitem [ref=e574]:
+          - generic [ref=e575]:
+            - generic [ref=e576]:
+              - img [ref=e578]
+              - generic [ref=e580]:
+                - link "Sub-pages render across locales › /rooms renders in en" [ref=e581] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-0aceb8d7d276305bc23f"
+                - generic [ref=e584] [cursor=pointer]: chromium
+            - generic [ref=e585]: 26.9s
+          - link "pages.spec.ts:7" [ref=e588] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-0aceb8d7d276305bc23f"
+            - generic [ref=e589]: pages.spec.ts:7
+        - listitem [ref=e590]:
+          - generic [ref=e591]:
+            - generic [ref=e592]:
+              - img [ref=e594]
+              - generic [ref=e596]:
+                - link "Sub-pages render across locales › /restaurant renders in en" [ref=e597] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-ddae3d39a10dbd549858"
+                - generic [ref=e600] [cursor=pointer]: chromium
+            - generic [ref=e601]: 26.5s
+          - link "pages.spec.ts:13" [ref=e604] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-ddae3d39a10dbd549858"
+            - generic [ref=e605]: pages.spec.ts:13
+        - listitem [ref=e606]:
+          - generic [ref=e607]:
+            - generic [ref=e608]:
+              - img [ref=e610]
+              - generic [ref=e612]:
+                - link "Sub-pages render across locales › /excursions renders in en" [ref=e613] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-d57437fe5198f7b05bdc"
+                - generic [ref=e616] [cursor=pointer]: chromium
+            - generic [ref=e617]: 23.3s
+          - link "pages.spec.ts:19" [ref=e620] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-d57437fe5198f7b05bdc"
+            - generic [ref=e621]: pages.spec.ts:19
+        - listitem [ref=e622]:
+          - generic [ref=e623]:
+            - generic [ref=e624]:
+              - img [ref=e626]
+              - generic [ref=e628]:
+                - link "Sub-pages render across locales › /rooms renders in de" [ref=e629] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-cb362a60918a2468aefa"
+                - generic [ref=e632] [cursor=pointer]: chromium
+            - generic [ref=e633]: 9.0s
+          - link "pages.spec.ts:7" [ref=e636] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-cb362a60918a2468aefa"
+            - generic [ref=e637]: pages.spec.ts:7
+        - listitem [ref=e638]:
+          - generic [ref=e639]:
+            - generic [ref=e640]:
+              - img [ref=e642]
+              - generic [ref=e644]:
+                - link "Sub-pages render across locales › /restaurant renders in de" [ref=e645] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-b810ab3a722638f4dec4"
+                - generic [ref=e648] [cursor=pointer]: chromium
+            - generic [ref=e649]: 12.9s
+          - link "pages.spec.ts:13" [ref=e652] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-b810ab3a722638f4dec4"
+            - generic [ref=e653]: pages.spec.ts:13
+        - listitem [ref=e654]:
+          - generic [ref=e655]:
+            - generic [ref=e656]:
+              - img [ref=e658]
+              - generic [ref=e660]:
+                - link "Sub-pages render across locales › /excursions renders in de" [ref=e661] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-65dd5c715b40f915529a"
+                - generic [ref=e664] [cursor=pointer]: chromium
+            - generic [ref=e665]: 14.9s
+          - link "pages.spec.ts:19" [ref=e668] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-65dd5c715b40f915529a"
+            - generic [ref=e669]: pages.spec.ts:19
+        - listitem [ref=e670]:
+          - generic [ref=e671]:
+            - generic [ref=e672]:
+              - img [ref=e674]
+              - generic [ref=e676]:
+                - link "Sub-pages render across locales › /rooms renders in es" [ref=e677] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-403dc72d03ba28db44b8"
+                - generic [ref=e680] [cursor=pointer]: chromium
+            - generic [ref=e681]: 18.4s
+          - link "pages.spec.ts:7" [ref=e684] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-403dc72d03ba28db44b8"
+            - generic [ref=e685]: pages.spec.ts:7
+        - listitem [ref=e686]:
+          - generic [ref=e687]:
+            - generic [ref=e688]:
+              - img [ref=e690]
+              - generic [ref=e692]:
+                - link "Sub-pages render across locales › /restaurant renders in es" [ref=e693] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-7acf05af9b3e513bfdc7"
+                - generic [ref=e696] [cursor=pointer]: chromium
+            - generic [ref=e697]: 4.7s
+          - link "pages.spec.ts:13" [ref=e700] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-7acf05af9b3e513bfdc7"
+            - generic [ref=e701]: pages.spec.ts:13
+        - listitem [ref=e702]:
+          - generic [ref=e703]:
+            - generic [ref=e704]:
+              - img [ref=e706]
+              - generic [ref=e708]:
+                - link "Sub-pages render across locales › /excursions renders in es" [ref=e709] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-7197c517098e41ecf302"
+                - generic [ref=e712] [cursor=pointer]: chromium
+            - generic [ref=e713]: 16.3s
+          - link "pages.spec.ts:19" [ref=e716] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-7197c517098e41ecf302"
+            - generic [ref=e717]: pages.spec.ts:19
+        - listitem [ref=e718]:
+          - generic [ref=e719]:
+            - generic [ref=e720]:
+              - img [ref=e722]
+              - generic [ref=e724]:
+                - link "404 handling › unknown locale returns not-found" [ref=e725] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-12450432d66ada56b1b3"
+                - generic [ref=e728] [cursor=pointer]: chromium
+            - generic [ref=e729]: 18.9s
+          - link "pages.spec.ts:28" [ref=e732] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-12450432d66ada56b1b3"
+            - generic [ref=e733]: pages.spec.ts:28
+        - listitem [ref=e734]:
+          - generic [ref=e735]:
+            - generic [ref=e736]:
+              - img [ref=e738]
+              - generic [ref=e740]:
+                - link "Shared layout on sub-pages › footer is present on /en/excursions" [ref=e741] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-4842b66ced09cce097f1"
+                - generic [ref=e744] [cursor=pointer]: chromium
+            - generic [ref=e745]: 15.2s
+          - link "pages.spec.ts:41" [ref=e748] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-4842b66ced09cce097f1"
+            - generic [ref=e749]: pages.spec.ts:41
+        - listitem [ref=e750]:
+          - generic [ref=e751]:
+            - generic [ref=e752]:
+              - img [ref=e754]
+              - generic [ref=e756]:
+                - link "Shared layout on sub-pages › clicking logo navigates to /en" [ref=e757] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-58719e589252cf2e1eb6"
+                - generic [ref=e760] [cursor=pointer]: chromium
+            - generic [ref=e761]: 18.2s
+          - link "pages.spec.ts:46" [ref=e764] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-58719e589252cf2e1eb6"
+            - generic [ref=e765]: pages.spec.ts:46
+        - listitem [ref=e766]:
+          - generic [ref=e767]:
+            - generic [ref=e768]:
+              - img [ref=e770]
+              - generic [ref=e772]:
+                - link "Sub-pages render across locales › /rooms renders in en" [ref=e773] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-4911f6a87c3b3db94e9e"
+                - generic [ref=e776] [cursor=pointer]: mobile-chrome
+            - generic [ref=e777]: 18.8s
+          - link "pages.spec.ts:7" [ref=e780] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-4911f6a87c3b3db94e9e"
+            - generic [ref=e781]: pages.spec.ts:7
+        - listitem [ref=e782]:
+          - generic [ref=e783]:
+            - generic [ref=e784]:
+              - img [ref=e786]
+              - generic [ref=e788]:
+                - link "Sub-pages render across locales › /restaurant renders in en" [ref=e789] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-237a6e21d66e1c48e9e8"
+                - generic [ref=e792] [cursor=pointer]: mobile-chrome
+            - generic [ref=e793]: 16.8s
+          - link "pages.spec.ts:13" [ref=e796] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-237a6e21d66e1c48e9e8"
+            - generic [ref=e797]: pages.spec.ts:13
+        - listitem [ref=e798]:
+          - generic [ref=e799]:
+            - generic [ref=e800]:
+              - img [ref=e802]
+              - generic [ref=e804]:
+                - link "Sub-pages render across locales › /excursions renders in en" [ref=e805] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-96c4fb50ef20562d847d"
+                - generic [ref=e808] [cursor=pointer]: mobile-chrome
+            - generic [ref=e809]: 13.8s
+          - link "pages.spec.ts:19" [ref=e812] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-96c4fb50ef20562d847d"
+            - generic [ref=e813]: pages.spec.ts:19
+        - listitem [ref=e814]:
+          - generic [ref=e815]:
+            - generic [ref=e816]:
+              - img [ref=e818]
+              - generic [ref=e820]:
+                - link "Sub-pages render across locales › /rooms renders in de" [ref=e821] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-0e8af93c943694f11cf9"
+                - generic [ref=e824] [cursor=pointer]: mobile-chrome
+            - generic [ref=e825]: 12.1s
+          - link "pages.spec.ts:7" [ref=e828] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-0e8af93c943694f11cf9"
+            - generic [ref=e829]: pages.spec.ts:7
+        - listitem [ref=e830]:
+          - generic [ref=e831]:
+            - generic [ref=e832]:
+              - img [ref=e834]
+              - generic [ref=e836]:
+                - link "Sub-pages render across locales › /restaurant renders in de" [ref=e837] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-72d85603caffe302302e"
+                - generic [ref=e840] [cursor=pointer]: mobile-chrome
+            - generic [ref=e841]: 12.5s
+          - link "pages.spec.ts:13" [ref=e844] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-72d85603caffe302302e"
+            - generic [ref=e845]: pages.spec.ts:13
+        - listitem [ref=e846]:
+          - generic [ref=e847]:
+            - generic [ref=e848]:
+              - img [ref=e850]
+              - generic [ref=e852]:
+                - link "Sub-pages render across locales › /excursions renders in de" [ref=e853] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-e265922ddf25af48ff5b"
+                - generic [ref=e856] [cursor=pointer]: mobile-chrome
+            - generic [ref=e857]: 12.2s
+          - link "pages.spec.ts:19" [ref=e860] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-e265922ddf25af48ff5b"
+            - generic [ref=e861]: pages.spec.ts:19
+        - listitem [ref=e862]:
+          - generic [ref=e863]:
+            - generic [ref=e864]:
+              - img [ref=e866]
+              - generic [ref=e868]:
+                - link "Sub-pages render across locales › /rooms renders in es" [ref=e869] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-a92cf1d921e69b73e9c4"
+                - generic [ref=e872] [cursor=pointer]: mobile-chrome
+            - generic [ref=e873]: 7.9s
+          - link "pages.spec.ts:7" [ref=e876] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-a92cf1d921e69b73e9c4"
+            - generic [ref=e877]: pages.spec.ts:7
+        - listitem [ref=e878]:
+          - generic [ref=e879]:
+            - generic [ref=e880]:
+              - img [ref=e882]
+              - generic [ref=e884]:
+                - link "Sub-pages render across locales › /restaurant renders in es" [ref=e885] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-3cb328bc854b3df69a56"
+                - generic [ref=e888] [cursor=pointer]: mobile-chrome
+            - generic [ref=e889]: 8.7s
+          - link "pages.spec.ts:13" [ref=e892] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-3cb328bc854b3df69a56"
+            - generic [ref=e893]: pages.spec.ts:13
+        - listitem [ref=e894]:
+          - generic [ref=e895]:
+            - generic [ref=e896]:
+              - img [ref=e898]
+              - generic [ref=e900]:
+                - link "Sub-pages render across locales › /excursions renders in es" [ref=e901] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-fbd7d5b6462af4e093fd"
+                - generic [ref=e904] [cursor=pointer]: mobile-chrome
+            - generic [ref=e905]: 7.7s
+          - link "pages.spec.ts:19" [ref=e908] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-fbd7d5b6462af4e093fd"
+            - generic [ref=e909]: pages.spec.ts:19
+        - listitem [ref=e910]:
+          - generic [ref=e911]:
+            - generic [ref=e912]:
+              - img [ref=e914]
+              - generic [ref=e916]:
+                - link "404 handling › unknown locale returns not-found" [ref=e917] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-9afd8f3c8057f5922ba3"
+                - generic [ref=e920] [cursor=pointer]: mobile-chrome
+            - generic [ref=e921]: 6.4s
+          - link "pages.spec.ts:28" [ref=e924] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-9afd8f3c8057f5922ba3"
+            - generic [ref=e925]: pages.spec.ts:28
+        - listitem [ref=e926]:
+          - generic [ref=e927]:
+            - generic [ref=e928]:
+              - img [ref=e930]
+              - generic [ref=e932]:
+                - link "Shared layout on sub-pages › footer is present on /en/excursions" [ref=e933] [cursor=pointer]:
+                  - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-142f0896e3dd6ee9dfb2"
+                - generic [ref=e936] [cursor=pointer]: mobile-chrome
+            - generic [ref=e937]: 6.6s
+          - link "pages.spec.ts:41" [ref=e940] [cursor=pointer]:
+            - /url: "#?q=s%3Afailed&testId=9bb6bb2ed574bebb3c58-142f0896e3dd6ee9dfb2"
+            - generic [ref=e941]: pages.spec.ts:41

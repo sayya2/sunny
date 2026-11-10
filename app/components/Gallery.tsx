@@ -1,56 +1,61 @@
-import Image from "next/image";
+"use client";
 
-const photos = [
-  {
-    src: "https://ak-d.tripcdn.com/images/1ik6112000nm96i9b9F61_R_960_660_R5_D.jpg",
-    alt: "Sunny Pavilion — property exterior",
-    tall: true,
-  },
-  {
-    src: "https://ak-d.tripcdn.com/images/1z64e12000lkqks7c7921_R_960_660_R5_D.png",
-    alt: "Sunny Pavilion — room interior",
-    tall: false,
-  },
-  {
-    src: "https://ak-d.tripcdn.com/images/0222912000lkc1p4n3CB6_R_960_660_R5_D.jpg",
-    alt: "Sunny Pavilion — guestroom",
-    tall: false,
-  },
-  {
-    src: "https://ak-d.tripcdn.com/images/0223m12000lkc2fjc970A_R_960_660_R5_D.jpg",
-    alt: "Sunny Pavilion — room amenities",
-    tall: true,
-  },
-  {
-    src: "https://ak-d.tripcdn.com/images/0220112000lkc1wtg54B0_R_960_660_R5_D.jpg",
-    alt: "Sunny Pavilion — balcony & garden",
-    tall: false,
-  },
-  {
-    src: "https://ak-d.tripcdn.com/images/1z64c12000lkqkzf9A90A_R_960_660_R5_D.png",
-    alt: "Sunny Pavilion — suite interior",
-    tall: false,
-  },
-  {
-    src: "https://images.unsplash.com/photo-1540202404-1b927e27fa8b?w=900&q=80",
-    alt: "Thoddoo beach at golden hour",
-    tall: false,
-  },
-  {
-    src: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=80",
-    alt: "Snorkeling in crystal-clear Maldivian waters",
-    tall: true,
-  },
-  {
-    src: "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=900&q=80",
-    alt: "Thoddoo turquoise lagoon",
-    tall: false,
-  },
-];
+import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 export default function Gallery() {
+  const t = useTranslations("gallery");
+
+  const photos = [
+    {
+      src: "https://ak-d.tripcdn.com/images/1ik6112000nm96i9b9F61_R_960_660_R5_D.jpg",
+      alt: t("alt0"),
+      tall: true,
+    },
+    {
+      src: "https://ak-d.tripcdn.com/images/1z64e12000lkqks7c7921_R_960_660_R5_D.png",
+      alt: t("alt1"),
+      tall: false,
+    },
+    {
+      src: "https://ak-d.tripcdn.com/images/0222912000lkc1p4n3CB6_R_960_660_R5_D.jpg",
+      alt: t("alt2"),
+      tall: false,
+    },
+    {
+      src: "https://ak-d.tripcdn.com/images/0223m12000lkc2fjc970A_R_960_660_R5_D.jpg",
+      alt: t("alt3"),
+      tall: true,
+    },
+    {
+      src: "https://ak-d.tripcdn.com/images/0220112000lkc1wtg54B0_R_960_660_R5_D.jpg",
+      alt: t("alt4"),
+      tall: false,
+    },
+    {
+      src: "https://ak-d.tripcdn.com/images/1z64c12000lkqkzf9A90A_R_960_660_R5_D.png",
+      alt: t("alt5"),
+      tall: false,
+    },
+    {
+      src: "https://images.unsplash.com/photo-1540202404-1b927e27fa8b?w=900&q=80",
+      alt: t("alt6"),
+      tall: false,
+    },
+    {
+      src: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=900&q=80",
+      alt: t("alt7"),
+      tall: true,
+    },
+    {
+      src: "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=900&q=80",
+      alt: t("alt8"),
+      tall: false,
+    },
+  ];
+
   return (
-    <section id="gallery" className="bg-white py-32">
+    <section id="gallery" className="bg-page py-32">
       <div className="max-w-7xl mx-auto px-8 md:px-16">
 
         {/* Header */}
@@ -64,8 +69,8 @@ export default function Gallery() {
             className="font-display text-charcoal leading-[1.05]"
             style={{ fontSize: "clamp(2.6rem, 5vw, 4rem)" }}
           >
-            The Pavilion<br />
-            <em>In Frame</em>
+            {t("heading1")}<br />
+            <em>{t("heading2")}</em>
           </h2>
           <a
             href="https://www.instagram.com/sunny.pavilion"
@@ -73,14 +78,13 @@ export default function Gallery() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-[11px] tracking-[0.25em] uppercase font-body text-amber border-b border-amber pb-px hover:text-amber-warm transition-colors"
           >
-            Follow @sunny.pavilion <span className="text-base leading-none">→</span>
+            {t("followUs")} <span className="text-base leading-none">→</span>
           </a>
         </div>
 
         {/* Photo grid */}
         <div
-          className="grid grid-cols-2 md:grid-cols-3 gap-3"
-          style={{ gridAutoRows: "280px" }}
+          className="grid grid-cols-2 md:grid-cols-3 gap-3 [grid-auto-rows:180px] md:[grid-auto-rows:280px]"
         >
           {photos.map((photo, i) => (
             <div
@@ -106,7 +110,7 @@ export default function Gallery() {
 
         <div className="mt-10 text-center">
           <p className="text-[14px] tracking-[0.14em] uppercase font-body text-warm-gray/50">
-            Tag us in your Thoddoo memories · #SunnyPavilion
+            {t("tagUs")}
           </p>
         </div>
       </div>

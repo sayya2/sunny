@@ -14,6 +14,7 @@
   --color-charcoal-soft:#2A2320;
   --color-warm-gray:    #8C7B6E;
   --color-warm-gray-lt: #B5A99F;
+  --color-page:         #F9F9F9;
 
   /* Typography */
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
@@ -26,12 +27,26 @@ html {
 }
 
 body {
-  background-color: #FAF7F2;
+  background-color: #F9F9F9;
   color: #1C1814;
   font-family: var(--font-jost), "Jost", sans-serif;
-  font-size: 20px;
+  font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+img:not([data-logo]) {
+  outline: 1px solid rgba(0, 0, 0, 0.08);
+  outline-offset: -1px;
+}
+
+:focus-visible {
+  outline: 2px solid #C4622D;
+  outline-offset: 3px;
 }
 
 /* ─── Keyframes ─────────────────────────────────────────── */

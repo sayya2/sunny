@@ -1,27 +1,27 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Rooms from "./components/Rooms";
-import Restaurant from "./components/Restaurant";
-import Excursions from "./components/Excursions";
-import Gallery from "./components/Gallery";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+"use client";
 
-export default function Home() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Rooms />
-        <Restaurant />
-        <Excursions />
-        <Gallery />
-        <Contact />
-      </main>
-      <Footer />
-    </>
-  );
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+
+const SUPPORTED = ['en', 'de', 'ru', 'es', 'zh'] as const;
+const STORAGE_KEY = 'sp-locale';
+
+export default function RootPage() {
+  const router = useRouter();
+
+  useEffect(() => {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (stored && (SUPPORTED as readonly string[]).includes(stored)) {
+      router.replace(`/${stored}`);
+      return;
+    }
+    const browserLang = navigator.language.split('-')[0];
+    const locale = (SUPPORTED as readonly string[]).includes(browserLang)
+      ? browserLang
+      : 'en';
+    localStorage.setItem(STORAGE_KEY, locale);
+    router.replace(`/${locale}`);
+  }, [router]);
+
+  return null;
 }

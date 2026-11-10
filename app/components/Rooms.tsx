@@ -1,154 +1,124 @@
-import Image from "next/image";
+"use client";
 
-const rooms = [
-  {
-    type: "Deluxe Room",
-    description:
-      "A refined retreat with a queen bed, private garden balcony, walk-in shower, and curated amenities. Perfect for couples seeking calm luxury.",
-    priceLow: "$150–$180",
-    priceHigh: "$180–$220",
-    size: "18 m²",
-    bed: "Queen Bed",
-    image: "https://ak-d.tripcdn.com/images/0223m12000lkc2fjc970A_R_960_660_R5_D.jpg",
-    features: ["Private Balcony", "Garden View", "Walk-in Shower", "Streaming TV", "Fridge"],
-  },
-  {
-    type: "Comfort Room",
-    description:
-      "Double bed and sofa bed with a serene garden view balcony — ideal for families or those who value extra space and flexibility.",
-    priceLow: "$150–$180",
-    priceHigh: "$180–$220",
-    size: "18 m²",
-    bed: "Double + Sofa",
-    image: "https://ak-d.tripcdn.com/images/1z64e12000lkqks7c7921_R_960_660_R5_D.png",
-    features: ["Private Balcony", "Garden View", "Sofa Bed", "Kettle", "Free WiFi"],
-  },
-  {
-    type: "Superior Room",
-    description:
-      "Enhanced garden views from an elevated balcony. Upgraded finishes and an in-room projector make this our most popular choice.",
-    priceLow: "$170–$200",
-    priceHigh: "$200–$250",
-    size: "18 m²",
-    bed: "Double + Sofa",
-    image: "https://ak-d.tripcdn.com/images/1ik0d12000nmaerb9F51E_R_960_660_R5_D.jpg",
-    features: ["Enhanced Garden View", "In-Room Projector", "Premium Bath", "Balcony Loungers"],
-  },
-  {
-    type: "Family Room",
-    description:
-      "Spacious accommodation designed for families — generous sleeping arrangements, private balcony, and all the comforts of home on a tropical island.",
-    priceLow: "$220–$280",
-    priceHigh: "$280–$350",
-    size: "32 m²",
-    bed: "Multiple Beds",
-    image: "https://ak-d.tripcdn.com/images/0220112000lkc1wtg54B0_R_960_660_R5_D.jpg",
-    features: ["Family Layout", "Private Balcony", "Extra Storage", "Garden View"],
-  },
-  {
-    type: "Suite",
-    description:
-      "Our finest accommodation — a premium suite offering expansive space, elevated service, and the full quiet luxury of island living.",
-    priceLow: "$220–$280",
-    priceHigh: "$280–$350",
-    size: "32 m²",
-    bed: "King Bed",
-    image: "https://ak-d.tripcdn.com/images/1z64c12000lkqkzf9A90A_R_960_660_R5_D.png",
-    features: ["King Bed", "Priority Service", "Extended Balcony", "Premium Amenities"],
-  },
-];
+import Image from "next/image";
+import { useTranslations } from "next-intl";
+import { FadeUp } from "./FadeUp";
+
+type Room = {
+  type: string;
+  bookingLabel: string;
+  description: string;
+  priceLow: string;
+  size: string;
+  bed: string;
+  image: string;
+  bestFor: string;
+  features: string[];
+};
 
 export default function Rooms() {
-  return (
-    <section id="rooms" className="bg-white py-32">
-      <div className="max-w-7xl mx-auto px-8 md:px-16">
+  const t = useTranslations("rooms");
 
-        {/* Header */}
+  const rooms: Room[] = [
+    {
+      type: t("withBalcony.type"),
+      bookingLabel: t("withBalcony.bookingLabel"),
+      description: t("withBalcony.description"),
+      priceLow: t("price"),
+      size: t("size"),
+      bed: t("bed"),
+      image: "https://ak-d.tripcdn.com/images/0223m12000lkc2fjc970A_R_960_660_R5_D.jpg",
+      bestFor: t("withBalcony.bestFor"),
+      features: [t("withBalcony.feat0"), t("withBalcony.feat1"), t("withBalcony.feat2"), t("withBalcony.feat3"), t("withBalcony.feat4")],
+    },
+    {
+      type: t("standard.type"),
+      bookingLabel: t("standard.bookingLabel"),
+      description: t("standard.description"),
+      priceLow: t("price"),
+      size: t("size"),
+      bed: t("bed"),
+      image: "https://ak-d.tripcdn.com/images/1z64e12000lkqks7c7921_R_960_660_R5_D.png",
+      bestFor: t("standard.bestFor"),
+      features: [t("standard.feat0"), t("standard.feat1"), t("standard.feat2"), t("standard.feat3"), t("standard.feat4")],
+    },
+    {
+      type: t("bed3.type"),
+      bookingLabel: t("bed3.bookingLabel"),
+      description: t("bed3.description"),
+      priceLow: t("price"),
+      size: t("size"),
+      bed: t("bed"),
+      image: "https://ak-d.tripcdn.com/images/1z64e12000lkqks7c7921_R_960_660_R5_D.png",
+      bestFor: t("bed3.bestFor"),
+      features: [t("bed3.feat0"), t("bed3.feat1"), t("bed3.feat2"), t("bed3.feat3"), t("bed3.feat4")],
+    },
+  ];
+
+  const sharedFeatures = [
+    t("shared0"), t("shared1"), t("shared2"), t("shared3"),
+    t("shared4"), t("shared5"), t("shared6"), t("shared7"),
+  ];
+
+  return (
+    <section id="rooms" className="bg-page py-32">
+      <div className="max-w-7xl mx-auto px-8 md:px-16">
         <div className="flex items-center gap-4 mb-5">
-          <span className="text-[15px] tracking-[0.14em] text-warm-gray uppercase font-body">02</span>
+          <span className="text-[15px] tracking-[0.14em] text-warm-gray uppercase font-body">
+            02
+          </span>
           <div className="h-px w-10 bg-warm-gray/25" />
         </div>
 
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-16 gap-6">
+        <div className="flex flex-col gap-6 mb-16 md:flex-row md:items-end md:justify-between">
           <h2
             className="font-display text-charcoal leading-[1.05]"
             style={{ fontSize: "clamp(2.6rem, 5vw, 4rem)" }}
           >
-            Rooms &<br />
-            <em>Accommodations</em>
+            {t("heading1")}
+            <br />
+            <em>{t("heading2")}</em>
           </h2>
           <p className="max-w-sm text-[18px] leading-8 text-warm-gray font-body font-light">
-            Nine thoughtfully appointed rooms, each with a private balcony and
-            the quiet luxury of island living. All rates include breakfast.
+            {t("intro")}
           </p>
         </div>
 
-        {/* Grid — first 4 in 2x2, suite full-width */}
-        <div className="grid md:grid-cols-2 gap-8">
-          {rooms.slice(0, 4).map((room) => (
-            <RoomCard key={room.type} room={room} />
+        <div className="grid gap-8 md:grid-cols-3">
+          {rooms.map((room, i) => (
+            <FadeUp key={room.type} delay={i * 0.08}>
+              <RoomCard room={room} checkAvailability={t("checkAvailability")} fromPrice={t("fromPrice", { price: room.priceLow })} />
+            </FadeUp>
           ))}
         </div>
 
-        {/* Suite — full width */}
-        <div className="mt-8">
-          <article className="group overflow-hidden border border-border bg-cream hover:shadow-lg transition-shadow duration-500 md:flex">
-            <div className="relative md:w-1/2 h-72 md:h-auto overflow-hidden shrink-0">
-              <Image
-                src={rooms[4].image}
-                alt={rooms[4].type}
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-              />
-              <div className="absolute inset-0 bg-charcoal/15 group-hover:bg-charcoal/5 transition-colors duration-500" />
-              <div className="absolute top-4 right-4 bg-amber text-white text-[10px] tracking-widest uppercase font-body px-3 py-1.5">
-                From {rooms[4].priceLow} · Low Season
-              </div>
-            </div>
-            <div className="p-8 md:p-12 flex flex-col justify-center">
-              <div className="flex items-start justify-between mb-4">
-                <h3 className="font-display text-charcoal text-[1.9rem]">{rooms[4].type}</h3>
-                <div className="text-right mt-1">
-                  <p className="text-warm-gray text-[9px] tracking-[0.2em] uppercase font-body">{rooms[4].size}</p>
-                  <p className="text-warm-gray text-[9px] tracking-[0.2em] uppercase font-body mt-0.5">{rooms[4].bed}</p>
-                </div>
-              </div>
-              <div className="h-px w-8 bg-amber mb-5" />
-              <p className="mb-6 text-[18px] leading-8 text-warm-gray font-body font-light">{rooms[4].description}</p>
-              <div className="flex flex-wrap gap-2 mb-7">
-                {rooms[4].features.map((f) => (
-                  <span key={f} className="border border-border px-2.5 py-1 text-[14px] tracking-[0.06em] uppercase font-body text-warm-gray">{f}</span>
-                ))}
-              </div>
-              <a href="#contact" className="inline-flex items-center gap-2 text-[15px] tracking-[0.14em] uppercase font-body text-amber border-b border-amber pb-px hover:text-amber-warm hover:border-amber-warm transition-colors">
-                Check Availability <span className="text-base leading-none">→</span>
-              </a>
-            </div>
-          </article>
-        </div>
+        <div className="mt-14 border-t border-warm-gray/20 pt-10">
+          <div className="flex flex-wrap gap-x-10 gap-y-3">
+            <p className="text-warm-gray/60 text-[14px] tracking-[0.14em] uppercase font-body">
+              {t("everyCapsuleIncludes")}
+            </p>
+            {sharedFeatures.map((item) => (
+              <span
+                key={item}
+                className="flex items-center gap-1.5 text-[14px] tracking-[0.06em] uppercase font-body text-warm-gray"
+              >
+                <span className="text-amber">✦</span> {item}
+              </span>
+            ))}
+          </div>
 
-        {/* All rooms share */}
-        <div className="mt-14 pt-10 border-t border-warm-gray/20 flex flex-wrap gap-x-10 gap-y-3">
-          <p className="text-warm-gray/60 text-[14px] tracking-[0.14em] uppercase font-body">All rooms include</p>
-          {["Free WiFi", "Air Conditioning", "Private Balcony", "Complimentary Breakfast", "Daily Housekeeping", "24-hr Front Desk", "Beach Shuttle"].map((item) => (
-            <span key={item} className="flex items-center gap-1.5 text-[14px] tracking-[0.06em] uppercase font-body text-warm-gray">
-              <span className="text-amber">✦</span> {item}
-            </span>
-          ))}
+          <p className="mt-4 text-[14px] tracking-[0.1em] uppercase font-body text-warm-gray/40">
+            {t("bookingNote")}
+          </p>
         </div>
-
-        <p className="mt-4 text-[14px] tracking-[0.1em] uppercase font-body text-warm-gray/40">
-          Rates shown are per night · Low season / High season · Contact us for exact availability
-        </p>
       </div>
     </section>
   );
 }
 
-function RoomCard({ room }: { room: typeof rooms[0] }) {
+function RoomCard({ room, checkAvailability, fromPrice }: { room: Room; checkAvailability: string; fromPrice: string }) {
   return (
-    <article className="group overflow-hidden border border-border bg-cream hover:shadow-lg transition-shadow duration-500">
+    <article className="group overflow-hidden border border-border bg-white transition-shadow duration-500 hover:shadow-lg">
       <div className="relative h-72 overflow-hidden">
         <Image
           src={room.image}
@@ -157,28 +127,57 @@ function RoomCard({ room }: { room: typeof rooms[0] }) {
           sizes="(max-width: 768px) 100vw, 50vw"
           className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
         />
-        <div className="absolute inset-0 bg-charcoal/15 group-hover:bg-charcoal/5 transition-colors duration-500" />
-        <div className="absolute top-4 right-4 bg-amber text-white text-[10px] tracking-widest uppercase font-body px-3 py-1.5">
-          From {room.priceLow}
+        <div className="absolute inset-0 bg-charcoal/15 transition-colors duration-500 group-hover:bg-charcoal/5" />
+        <div className="absolute top-4 right-4 bg-amber px-3 py-1.5 text-[10px] tracking-widest uppercase font-body text-white">
+          {fromPrice}
         </div>
       </div>
+
       <div className="p-8 md:p-10">
-        <div className="flex items-start justify-between mb-4">
-          <h3 className="font-display text-charcoal text-[1.6rem]">{room.type}</h3>
-          <div className="text-right mt-1">
-            <p className="text-warm-gray text-[14px] tracking-[0.1em] uppercase font-body">{room.size}</p>
-            <p className="mt-0.5 text-[14px] tracking-[0.1em] uppercase font-body text-warm-gray">{room.bed}</p>
+        <div className="mb-4 flex items-start justify-between gap-5">
+          <div>
+            <h3 className="font-display text-[1.6rem] text-charcoal">
+              {room.type}
+            </h3>
+            <p className="mt-2 text-[14px] tracking-[0.1em] uppercase font-body text-warm-gray">
+              {room.bookingLabel}
+            </p>
+          </div>
+
+          <div className="mt-1 text-right">
+            <p className="text-[14px] tracking-[0.1em] uppercase font-body text-warm-gray">
+              {room.size}
+            </p>
+            <p className="mt-0.5 text-[14px] tracking-[0.1em] uppercase font-body text-warm-gray">
+              {room.bed}
+            </p>
           </div>
         </div>
-        <div className="h-px w-8 bg-amber mb-5" />
-        <p className="mb-6 text-[18px] leading-8 text-warm-gray font-body font-light">{room.description}</p>
-        <div className="flex flex-wrap gap-2 mb-7">
-          {room.features.map((f) => (
-            <span key={f} className="border border-border px-2.5 py-1 text-[14px] tracking-[0.06em] uppercase font-body text-warm-gray">{f}</span>
+
+        <div className="mb-5 h-px w-8 bg-amber" />
+        <p className="mb-6 text-[18px] leading-8 text-warm-gray font-body font-light">
+          {room.description}
+        </p>
+        <p className="mb-6 text-[17px] leading-8 text-charcoal/70 font-body font-light">
+          {room.bestFor}
+        </p>
+
+        <div className="mb-7 flex flex-wrap gap-2">
+          {room.features.map((feature) => (
+            <span
+              key={feature}
+              className="border border-border px-2.5 py-1 text-[14px] tracking-[0.06em] uppercase font-body text-warm-gray"
+            >
+              {feature}
+            </span>
           ))}
         </div>
-        <a href="#contact" className="inline-flex items-center gap-2 text-[15px] tracking-[0.14em] uppercase font-body text-amber border-b border-amber pb-px hover:text-amber-warm hover:border-amber-warm transition-colors">
-          Check Availability <span className="text-base leading-none">→</span>
+
+        <a
+          href="/#contact"
+          className="inline-flex items-center gap-2 border-b border-amber pb-px text-[15px] tracking-[0.14em] uppercase font-body text-amber transition-colors hover:border-amber-warm hover:text-amber-warm"
+        >
+          {checkAvailability} <span className="text-base leading-none">→</span>
         </a>
       </div>
     </article>
